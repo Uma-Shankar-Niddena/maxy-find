@@ -1,10 +1,61 @@
 {
-  "extends": "./tsconfig.base.json",
+
   "compileOnSave": false,
-  "files": [],
-  "references": [
-    {
-      "path": "./apps/maxy-services "
-    }
-  ]
+
+  "compilerOptions": {
+
+    "rootDir": ".",
+
+    "sourceMap": true,
+
+    "declaration": false,
+
+    "moduleResolution": "node",
+
+    "emitDecoratorMetadata": true,
+
+    "experimentalDecorators": true,
+
+    "importHelpers": true,
+
+    "target": "ES2021",
+
+    "module": "esnext",
+
+    "lib": ["ES2021", "dom"],
+
+    "skipLibCheck": true,
+
+    "skipDefaultLibCheck": true,
+
+    "baseUrl": ".",
+
+    "paths": {},
+
+    "jsx": "preserve",
+
+    "allowJs": true,
+
+    "esModuleInterop": true,
+
+    "allowSyntheticDefaultImports": true,
+
+    "strict": false,
+
+    "forceConsistentCasingInFileNames": true,
+
+    "noEmit": true,
+
+    "resolveJsonModule": true,
+
+    "isolatedModules": true,
+
+    "incremental": true
+
+  },
+
+  "exclude": ["node_modules", "tmp"]
+
 }
+
+ 

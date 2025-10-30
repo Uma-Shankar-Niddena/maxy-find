@@ -1,0 +1,9 @@
+{
+  "name": "matrimony-project",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "matrimony-project",
+  "projectType": "application",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project matrimony-project --web",
+  "targets": {}
+}
